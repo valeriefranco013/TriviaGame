@@ -33,10 +33,7 @@ public class Main {
             }
         }
 
-        String url = "https://opentdb.com/api.php?amount="
-                + amount + "&category=" + category
-                + "&difficulty=" + difficulty
-                + "&type=multiple";
+        String url = "https://opentdb.com/api.php?amount=" + amount + "&category=" + category + "&difficulty=" + difficulty + "&type=multiple";
 
         input.nextLine();
 
